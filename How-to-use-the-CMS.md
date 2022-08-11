@@ -1,26 +1,3 @@
-## Contents
-
-1. [Log into the site](#log-into-the-site)
-2. [Add Entries](#add-entries)
-3. [Add SoundCloud embeds to Entries](#add-soundcloud-embeds-to-entries)
-4. [Make a Logbook](#make-a-logbook)
-5. [Add SoundCloud embeds to Logbooks](#add-soundcloud-embeds-to-logbooks)
-6. [Add a Story](#add-a-story)
-7. [Add images to Stories and Logbook Entries](#add-images-to-stories-and-logbook-entries)
-8. [How to use the Radio Player](#how-to-use-the-radio-player)
-9. [Add a Radio Episode](#add-a-radio-episode)
-10. [Creating a Tag](#creating-a-tag)
-11. [Using Filters](#using-filters)
-12. [Index pages](#index-pages)
-13. [Add a Contributor](#add-a-contributor)
-14. [Workflows](#workflows)
-15. [Scheduled Publishing](#scheduled-publishing)
-16. [Editing 'Information type' pages](#editing-information-type-pages)
-17. [Editing the footer](#editing-the-footer)
-18. [Wagtail admin](#wagtail-admin)
-
----
-
 ## Log into the site
 
 <a href="https://www.loom.com/share/58b4fc5335fa40d7b61244489f2a3be6">
