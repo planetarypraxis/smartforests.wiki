@@ -46,7 +46,7 @@ The more diverse logbook entries the better! The site will be richer and more in
 3. Click on Add Child Page.
 4. Give your entry a title.
 5. Add some tags – these might be broadly the same as the main logbook page, but you can include additional tags.
-6. Add geographical data, especially if the location for the logbook entry differs from the main logbook page. For example, a project might be led from Mexico, but the specific element you want to draw attention to in a logbook entry might take place in Panama – in this case, the logbook could include both locations.
+6. Add geographical data if the location for the logbook entry differs from the main logbook. For example, a project might be led from Mexico, but the specific element you want to draw attention to in a logbook entry might take place in Panama – in this case, the logbook could include both locations, and then both will show up on the map.
 7. Add text, quotations, images, or embedded videos to the body of the entry. The image that comes first will automatically become the image shown on the Logbooks index page (see below for more details about adding images).
 8. When finished you can either save the draft, or click the arrow next to Publish to Submit for Moderation.
 9. Once published you are done!
