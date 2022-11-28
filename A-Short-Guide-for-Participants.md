@@ -28,7 +28,7 @@ Logbooks are collections of entries, bound together by a common theme. Note: log
 4. Give your logbook a title.
 5. Select what tags you want to be shown with the logbook.
 6. Add a geographical location as both a pin on the map and a place name.
-7. Use the Description box to give a brief overview of the project and/or data, mentioning how they engage digital technologies in forest environments.
+7. Use the Description box to give a brief overview of the project and/or data, mentioning how they engage digital technologies in forest environments. To add more detail, images and other media, please add a Logbook entry (see below).
 8. When you're finished with this stage, either save as a draft, or click Submit for Moderation to notify a member of the Smart Forests team that your page is ready for publishing.
 9. Once submitted you are done!
 
