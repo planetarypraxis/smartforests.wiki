@@ -20,7 +20,7 @@ If you've forgotten your password, you can reset it at [https://atlas.smartfores
     <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/5ecfb4df860c40c9b3b23ab005735368-with-play.gif">
   </a>
 
-Logbooks are collections of entries, bound together by a common theme.
+Logbooks are collections of entries, bound together by a common theme. Note: logbooks are only used for short textual descriptions to introduce a project (for example, see the top description box in this logbook on MapBiomas: https://atlas.smartforests.net/en/logbooks/mapbiomas/). In order to add images, other media, and more detailed information to a Logbook, please see below about how to create a separate Logbook Entry.
 
 1. Log in to the Smart Forests Atlas.
 2. Head to [https://atlas.smartforests.net/admin/pages/213/](https://atlas.smartforests.net/admin/pages/213/)
@@ -29,9 +29,8 @@ Logbooks are collections of entries, bound together by a common theme.
 5. Select what tags you want to be shown with the logbook.
 6. Add a geographical location as both a pin on the map and a place name.
 7. Use the Description box to give a brief overview of the project and/or data, mentioning how they engage digital technologies in forest environments.
-8. When you're finished with this stage, either save as a draft, or click the arrow next to Publish to Submit for Moderation.
+8. When you're finished with this stage, either save as a draft, or click Submit for Moderation to notify a member of the Smart Forests team that your page is ready for publishing.
 9. Once submitted you are done!
-10. In order to add images, other media, and more detailed information to a Logbook, create a separate Logbook Entry.
 
 ---
 
@@ -42,8 +41,8 @@ Each logbook is composed of individual entries. Logbook entries are short resear
 The more diverse logbook entries the better! The site will be richer and more interesting the more these are added.
 
 1. Log in to the Smart Forests Atlas Wagtail CMS.
-2. Head to the logbook where you want to add an entry (enter the logbook itself through the arrow on the right).
-3. Click on Add Child Page.
+2. Head to [https://atlas.smartforests.net/admin/pages/213/](https://atlas.smartforests.net/admin/pages/213/) and find the logbook to which you want to add a logbook entry. 
+3. Hover over the logbook's title and click on Add Child Page below.
 4. Give your entry a title.
 5. Add some tags – these might be broadly the same as the main logbook page, but you can include additional tags.
 6. Add geographical data if the location for the logbook entry differs from the main logbook. For example, a project might be led from Mexico, but the specific element you want to draw attention to in a logbook entry might take place in Panama – in this case, the logbook could include both locations, and then both will show up on the map.
