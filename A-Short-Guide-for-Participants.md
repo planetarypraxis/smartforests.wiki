@@ -20,7 +20,7 @@ If you've forgotten your password, you can reset it at [https://atlas.smartfores
     <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/5ecfb4df860c40c9b3b23ab005735368-with-play.gif">
   </a>
 
-Logbooks are collections of entries, bound together by a common theme. Note: logbooks are only used for short textual descriptions to introduce a project (for example, see the top description box in this logbook on MapBiomas: https://atlas.smartforests.net/en/logbooks/mapbiomas/). In order to add images, other media, and more detailed information to a Logbook, please see below about how to create a separate Logbook Entry.
+Logbooks are collections of entries, bound together by a common theme. Note: logbooks are only used for short textual descriptions to introduce a project (for example, the top description box of this MapBiomas logbook: https://atlas.smartforests.net/en/logbooks/mapbiomas/). In order to add images, other media, and more detailed information to a Logbook, please see below about how to create a separate Logbook Entry.
 
 1. Log in to the Smart Forests Atlas.
 2. Head to [https://atlas.smartforests.net/admin/pages/213/](https://atlas.smartforests.net/admin/pages/213/)
