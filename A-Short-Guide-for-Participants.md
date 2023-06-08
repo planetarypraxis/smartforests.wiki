@@ -111,10 +111,11 @@ To add a cover image to a story, scroll down to the image section at the bottom 
 4. Select or upload the audio file for the episode.
 5. Select what tags you want to be shown with the episode.
 6. Add a geographical location as both a pin on the map and a place name.
-7. Add an image to appear at the top of the radio page. This image will also appear as a small icon on the Radio index page. Ideal image dimensions are any variation on 480 x 270 pixels, e.g. 960 x 540, 1440 x 810, 1920 x 1080, 2400 x 1350, 2880 x 1620, 3360 x 1890, 3840 x 2160 (the larger the better). Open-source software such as [Gimp](https://www.gimp.org/) can help with resizing.
-7. In the body section, add text to give a brief description of the radio content, including details of speakers, producers, etc.
-8. When you are finished, either save the draft, or click the arrow next to Publish to Submit for Moderation.
-9. Once submitted you are done!
+7. Add an image to appear at the top of the radio page. 
+8. Add a thumbnail image (this should ideally be square) to appear on the Radio index page.
+9. In the body section, add text to give a brief description of the radio content, including details of speakers, producers, etc.
+10. When you are finished, either save the draft, or click the arrow next to Publish to Submit for Moderation.
+11. Once submitted you are done!
 
 ---
 
