@@ -4,10 +4,7 @@ Just to go over the basics, this is how to add any new locale to the site.
 
 1. Go to settings > locale
 2. Click "add a locale"
-3. Click "enable" under "synchronise" and select English — this is the fallback that @conatus was talking about.
-  - You could select  a different language to synchronise from, if you prefer not to fall back to English for a certain locale.
-  - This ensures that all the normal pages (e.g. Map, Logbook Index, etc.) show up
-  - It also allows users to switch between different translations of existing pages that haven't been translated under the new locale yet
+3. [Update 2023] Do not click "enable" under "synchronise" because for the moment the synchronisation process is timing out before it is complete. Synchronisation would usually allow for all pages to appear in every locate, and to fall back to English or another language if they haven't been translated yet. 
 
 ![create-locale](https://user-images.githubusercontent.com/237556/151366959-d75d823d-f127-4625-b666-6864542e3e32.gif)
 
@@ -30,7 +27,7 @@ You can create a new page in any locale, as long as you've added it at the globa
 
 ![create-locale-page](https://user-images.githubusercontent.com/237556/151366670-c79d8208-45ba-4820-bab0-28a107167c2c.gif)
 
-# Add a translation for this non-English page
+# Add a translation for a Logbook, Radio, or Story page
 
 ### First, set up translations to other languages for this page
   
@@ -45,7 +42,8 @@ You can create a new page in any locale, as long as you've added it at the globa
 1. Go to the page editor for this page
 2. In the header, select the current language dropdown and select the new target translation language
 3. Add translations for the various fields
-4. Click "save" for those fields, in line
-5. Publish the translation
+4. If there are hyperlinks in the text, then copy the <a> and </a> and paste them around the relevant translated text to retain these links.
+5. Click "save" for those fields, in line
+6. Publish the translation
 
 ![add-locale-page-translation](https://user-images.githubusercontent.com/237556/151366182-704aca6c-b80e-4164-a2c9-c95ef87a2bc2.gif)
