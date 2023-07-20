@@ -42,8 +42,8 @@ You can create a new page in any locale, as long as you've added it at the globa
 1. Go to the page editor for this page
 2. In the header, select the current language dropdown and select the new target translation language
 3. Add translations for the various fields
-4. If there are hyperlinks in the text, then copy the <a> and </a> and paste them around the relevant translated text to retain these links.
+4. If there are hyperlinks in the text, then copy the < a > and < / a > and paste them around the relevant translated text to retain these links.
 5. Click "save" for those fields, in line
-6. Publish the translation
+6. Publish the translation.
 
 ![add-locale-page-translation](https://user-images.githubusercontent.com/237556/151366182-704aca6c-b80e-4164-a2c9-c95ef87a2bc2.gif)
