@@ -41,7 +41,8 @@ Each logbook is composed of individual entries. Logbook entries are short resear
 The more diverse logbook entries the better! The site will be richer and more interesting the more these are added.
 
 1. Log in to the Smart Forests Atlas Wagtail CMS.
-2. Head to [https://atlas.smartforests.net/admin/pages/213/](https://atlas.smartforests.net/admin/pages/213/) and find the logbook to which you want to add a logbook entry. 
+2. Head to [https://atlas.smartforests.net/admin/pages/213/](https://atlas.smartforests.net/admin/pages/213/) and find one of your logbooks to which you want to add a logbook entry. 
+**Note:** If you have not created a logbook yet, create one before adding logbook entries - for guidance, refer to the steps in [Make a Logbook](https://github.com/planetarypraxis/smartforests/wiki/A-Short-Guide-for-Participants#make-a-logbook).
 3. Hover over the logbook's title and click on Add Child Page below.
 4. Give your entry a title.
 5. Add some tags – these might be broadly the same as the main logbook page, but you can include additional tags.
