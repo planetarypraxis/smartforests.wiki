@@ -26,7 +26,7 @@ Now, the tag cloud is implemented using a simpler approach. Each pair of tags ar
 
 Describing this is quite complex in words, so it is easier to describe them in code.
 
-- The [TagCloud class](https://github.com/planetarypraxis/smartforests/blob/main/logbooks/models/tag_cloud.py) describes how tag clouds are created. 
+- [`tag_cloud.py`](https://github.com/planetarypraxis/smartforests/blob/main/smartforests/tag_cloud.py) describes how tag clouds are created. 
 - [`tag_cloud.js`](https://github.com/planetarypraxis/smartforests/blob/main/smartforests/static/js/tag_cloud.js) Javascript code handles the display of tag clouds.
 
 The Javascript code depends on [D3.js](https://d3js.org/) and [cola.js](https://ialab.it.monash.edu/webcola/) for displaying the graph. 
