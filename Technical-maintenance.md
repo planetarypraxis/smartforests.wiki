@@ -8,7 +8,7 @@
 
 ## Third party services
 
-- Digital Ocean App Platform (Compute, database hosting, object storage & CDN)
+- Render App Platform (Compute, database hosting, object storage & CDN)
 - Mapbox
 
 ## [Developer quickstart](https://github.com/planetarypraxis/smartforests#readme)
