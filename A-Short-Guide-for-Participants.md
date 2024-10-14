@@ -13,6 +13,14 @@ If you've forgotten your password, you can reset it at [https://atlas.smartfores
 
 ---
 
+## Warning on editing already-translated content
+
+Please note, changing existing content that has been manually translated will clear these manual translations. E.G. If a page has been written in English, and manually translated into Spanish, editing the page in English will cause the Spanish translations to be lost.
+
+These translations can be recovered by viewing the page revisions of the translated page.
+
+---
+
 ## Make a Logbook
 
 <a href="https://www.loom.com/share/5ecfb4df860c40c9b3b23ab005735368">
