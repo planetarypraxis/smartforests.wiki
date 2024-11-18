@@ -28,7 +28,7 @@ The steps for translating content are as follows:
 2. In the child page list, find the page to be translated.
 3. Click the "..." overflow menu button, then click "Translate".
 4. Select all the languages, then click "Submit".
-5. You should be redirected to the Edit page of the content being translated.
+5. You should be redirected to the child page list. Click the title of the child page to translate to open the Edit page.
 6. In the top right of the page, ensure the info tab is open by clicking the "(i)" icon.
 7. Use the "Switch Locales" button here to work through the available languages.
 8. For each translation, click the "Translate automatically" button, with DeepL or with Google Translate for Hindi.
