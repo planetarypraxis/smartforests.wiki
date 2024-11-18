@@ -27,22 +27,19 @@ If you wish to make any updates to the published page you contributed to, please
 
 ## Make a Logbook
 
-<a href="https://www.loom.com/share/5ecfb4df860c40c9b3b23ab005735368">
-    <p>Adding Entries To Logbooks - Watch Video</p>
-    <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/5ecfb4df860c40c9b3b23ab005735368-with-play.gif">
-  </a>
-
 Logbooks are collections of entries, bound together by a common theme. Note: logbooks are only used for short textual descriptions to introduce a project (for example, the top description box of this MapBiomas logbook: https://atlas.smartforests.net/en/logbooks/mapbiomas/). In order to add images, other media, and more detailed information to a Logbook, please see below about how to create a separate Logbook Entry.
 
 1. Log in to the Smart Forests Atlas.
-2. Head to [https://atlas.smartforests.net/admin/pages/213/](https://atlas.smartforests.net/admin/pages/213/)
-3. Click on Add Child Page.
-4. Give your logbook a title.
-5. Select what tags you want to be shown with the logbook.
-6. Add a geographical location as both a pin on the map and a place name.
-7. Use the Description box to give a brief overview of the project and/or data, mentioning how they engage digital technologies in forest environments. To add more detail, images and other media, please add a Logbook entry (see below).
-8. When you're finished with this stage, either save as a draft, or click Submit for Moderation to notify a member of the Smart Forests team that your page is ready for publishing.
-9. Once submitted you are done!
+2. Click on "Pages" in the left-hand sidebar.
+3. Click on the ">" arrow on the right of the "Atlas" entry in the language you are working on.
+4. Click on "Logbooks" (or its translation, e.g. "Diarios del Bordo").
+5. In the top navbar of this page, click "Add Child Page".
+6. Give your logbook a title.
+7. Select what tags you want to be shown with the logbook.
+8. Add a geographical location as both a pin on the map and a place name.
+9. Use the Description box to give a brief overview of the project and/or data, mentioning how they engage digital technologies in forest environments. To add more detail, images and other media, please add a Logbook entry (see below).
+10. When you're finished with this stage, either save as a draft, or click Submit for Moderation to notify a member of the Smart Forests team that your page is ready for publishing.
+11. Once submitted you are done!
 
 ---
 
@@ -53,15 +50,24 @@ Each logbook is composed of individual entries. Logbook entries are short resear
 The more diverse logbook entries the better! The site will be richer and more interesting the more these are added.
 
 1. Log in to the Smart Forests Atlas Wagtail CMS.
-2. Head to [https://atlas.smartforests.net/admin/pages/213/](https://atlas.smartforests.net/admin/pages/213/) and find one of your logbooks to which you want to add a logbook entry. 
-**Note:** If you have not created a logbook yet, create one before adding logbook entries - for guidance, refer to the steps in [Make a Logbook](https://github.com/planetarypraxis/smartforests/wiki/A-Short-Guide-for-Participants#make-a-logbook).
-3. Hover over the logbook's title and click the '+' icon, which will add a child page (i.e. a logbook entry) for the chosen logbook.
+2. Using the left-hand sidebar, click "Pages", then the ">" arrow on the right of the "Atlas" entry in the language you are working on,
+  then the ">" arrow on the right of "Logbooks" (or the translation of "Logbooks), then click the title of the Logbook you wish to work on.
+3. Click "Add Child Page" in the top navbar of this page.
 4. Give your entry a title.
 5. Add some tags – these might be broadly the same as the main logbook page, but you can include additional tags.
 6. Add geographical data if the location for the logbook entry differs from the main logbook. For example, a project might be led from Mexico, but the specific element you want to draw attention to in a logbook entry might take place in Panama – in this case, the logbook could include both locations, and then both will show up on the map.
 7. Add text, quotations, images, or embedded videos to the body of the entry. The image that comes first will automatically become the image shown on the Logbooks index page (see below for more details about adding images).
 8. When finished you can either save the draft, or click the arrow next to Publish to Submit for Moderation.
 9. Once published you are done!
+
+<div>
+    <a href="https://www.loom.com/share/7246554a643b4497b6a56c934900f3fb">
+      <p>Add a Logbook and Logbook Entry - Watch Video</p>
+    </a>
+    <a href="https://www.loom.com/share/7246554a643b4497b6a56c934900f3fb">
+      <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/7246554a643b4497b6a56c934900f3fb-d1f49dbe84935f6d-full-play.gif">
+    </a>
+  </div>
 
 ---
 
@@ -71,8 +77,9 @@ The more diverse logbook entries the better! The site will be richer and more in
 Stories are longer articles focusing on a particular topic and linking together different Atlas entries.
 
 1. Log in to the Smart Forests Atlas.
-2. Head to [https://atlas.smartforests.net/admin/pages/231/](https://atlas.smartforests.net/admin/pages/231/)
-3. Click on Add Child Page.
+2. Using the left-hand sidebar, click "Pages", then the ">" arrow on the right of the "Atlas" entry in the language you are working on, 
+  then click on "Stories".
+3. Click on "Add Child Page" in the top navbar.
 4. Give your story a title.
 5. Select what tags you want to be shown with the story.
 6. Add a geographical location as both a pin on the map and a place name.
@@ -80,19 +87,18 @@ Stories are longer articles focusing on a particular topic and linking together 
 8. When you are finished either save the draft, or click the arrow next to Publish to Submit for Moderation.
 9. Once submitted you are done!
 
-<a href="https://www.loom.com/share/54dc9a33b0194461a9d62c7eb0c1ee5e">
-    <p>Add a story - Watch Video</p>
-    <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/54dc9a33b0194461a9d62c7eb0c1ee5e-with-play.gif">
-  </a>
+<div>
+    <a href="https://www.loom.com/share/6c4661bdace943138ff72f85ef220cf2">
+      <p>Add a Story - Watch Video</p>
+    </a>
+    <a href="https://www.loom.com/share/6c4661bdace943138ff72f85ef220cf2">
+      <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/6c4661bdace943138ff72f85ef220cf2-eea5af3deeab4726-full-play.gif">
+    </a>
+  </div>
 
 ---
 
 ## Add images to Stories and Logbook entries
-
-<a href="https://www.loom.com/share/fb81b9fc875e4844be527255806b5916">
-    <p>Adding images - Watch Video</p>
-    <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/fb81b9fc875e4844be527255806b5916-1645454516564-with-play.gif">
-  </a>
 
 1. Please make sure you have the right to use any images you include on the Atlas, and give appropriate credit.
 2. To add an image to a logbook entry or story click edit.
@@ -113,41 +119,49 @@ To add a cover image to a story, scroll down to the image section at the bottom 
 
 ## Add a Radio Episode
 
-<a href="https://www.loom.com/share/d4debb3da3744021b29d153a703adbee">
-    <p>Add a radio episode - Watch Video</p>
-    <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/d4debb3da3744021b29d153a703adbee-with-play.gif">
-  </a>
+1. Log in to the Smart Forests Atlas.
+2. Using the left-hand sidebar, click "Pages", then the ">" arrow on the right of the "Atlas" entry in the language you are working on, 
+  then click on "Radio".
+3. Click "Add Child Page".
+4. Give the episode a title.
+5. Select or upload the audio file for the episode.
+6. Select what tags you want to be shown with the episode.
+7. Add a geographical location as both a pin on the map and a place name.
+8. Add an image to appear at the top of the radio page. 
+9. Add a thumbnail image (this should ideally be square) to appear on the Radio index page.
+10. In the body section, add text to give a brief description of the radio content, including details of speakers, producers, etc.
+11. When you are finished, either save the draft, or click the arrow next to Publish to Submit for Moderation.
+12. Once submitted you are done!
 
-1. Head to https://atlas.smartforests.net/admin/pages/234/
-2. Click Add Child Page.
-3. Give the episode a title.
-4. Select or upload the audio file for the episode.
-5. Select what tags you want to be shown with the episode.
-6. Add a geographical location as both a pin on the map and a place name.
-7. Add an image to appear at the top of the radio page. 
-8. Add a thumbnail image (this should ideally be square) to appear on the Radio index page.
-9. In the body section, add text to give a brief description of the radio content, including details of speakers, producers, etc.
-10. When you are finished, either save the draft, or click the arrow next to Publish to Submit for Moderation.
-11. Once submitted you are done!
+---
+
+## Add a Radio Playlist
+
+1. Log in to the Smart Forests Atlas.
+2. Using the left-hand sidebar, click "Pages", then the ">" arrow on the right of the "Atlas" entry in the language you are working on, 
+  then click on "Playlist".
+3. Click "Add Child Page".
+4. Give the playlist a title.
+5. Select the Radio episodes you wish to be part of this playlist.
+6. In the body section, add text to give a brief description of the radio content, including details of speakers, producers, etc.
+7. When you are finished, either save the draft, or click the arrow next to Publish to Submit for Moderation.
+8. Once submitted you are done!
 
 ---
 
 ## Add a Contributor
 
-<a href="https://www.loom.com/share/7b86f399ef564eda8739ba0cd9b7b586">
-    <p>Add a contributor - Watch Video</p>
-    <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/7b86f399ef564eda8739ba0cd9b7b586-with-play.gif">
-  </a>
-
-1. Head to https://atlas.smartforests.net/admin/pages/236/
+2. Using the left-hand sidebar, click "Pages", then the ">" arrow on the right of the "Atlas" entry in the language you are working on, 
+  then click on "Contributors".
 2. Click Add Child Page.
 3. Give the page a title.
 4. Add the byline that you want for the contributor e.g. Researcher.
 5. Select or upload an image as an avatar.
 6. Add a geographic location for the contributor if you wish.
 7. Add any text, media content or images you would like in the body field.
-8. When you are finished, either save the draft, or click the arrow next to Publish to Submit for Moderation.
-9. Once submitted you are done!
+8. Select a tag for the contributor to display them in the correct group on the Contributors page.
+9. When you are finished, either save the draft, or click the arrow next to Publish to Submit for Moderation.
+10. Once submitted you are done!
 
 ---
 
