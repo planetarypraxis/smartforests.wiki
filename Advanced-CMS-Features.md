@@ -60,7 +60,8 @@ It is good practice to submit the tag for translation after creating it, which y
 5. Click the overflow "..." to the right of the tag name.
 6. Select "Translate"
 7. Select all the languages, and then click "Submit".
-8. You should be redirected to the "Edit" page for the tag.
+8. You should be redirected to the "Edit" page for the tag. If not, you will have to navigate
+  to the tag again, then click the name of the tag to get to this "Edit" page.
 9. In the top right of the page, ensure the info tab is open by clicking the "(i)" icon.
 10. Use the "Switch Locales" button here to work through the available languages.
 11. For each translation, click the "Translate automatically" button, with DeepL or with Google Translate for Hindi.
