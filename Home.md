@@ -2,4 +2,4 @@ The atlas is a tool to capture and narrate smart forests data, including fieldwo
 
 ### Site overview
 
-![](https://raw.githubusercontent.com/planetarypraxis/smartforests/main/docs/screenshots/Site_overview.png)
+<img width="913" alt="image" src="https://github.com/user-attachments/assets/1e138afc-e4a7-4bed-a83b-d99efdc4746b">
