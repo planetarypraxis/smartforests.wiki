@@ -1,0 +1,113 @@
+---
+
+## Warning on editing translated content
+
+Please note, content on the Atlas platform is provided in six languages, and editing the already published content will clear translations. E.G. If a page has been written in English, editing the page in English will cause translations to be lost.
+
+These translations can be recovered by viewing the page revisions of the translated page.
+
+---
+## Add SoundCloud embeds to Entries
+
+<a href="https://www.loom.com/share/280d3196b37c4656994e48c7b0e0c410">
+    <p>Adding SoundCloud to logbooks - Watch Video</p>
+    <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/280d3196b37c4656994e48c7b0e0c410-with-play.gif">
+  </a>
+
+1. Locate a SoundCloud page you want to embed, for example [https://soundcloud.com/crickets-tinnitussleepsolution](https://soundcloud.com/crickets-tinnitussleepsolution)
+2. Find a Logbook Entry you want to embed SoundCloud into.
+3. Add an Embed to the body.
+4. Paste in SoundCloud entry to the large text field.
+5. When done you can either save the draft, or click the arrow next to Publish to Submit for Moderation.
+6. The SoundCloud widget should now be embedded onto the page.
+
+---
+
+## Add SoundCloud embeds to Logbooks
+
+To add a soundcloud to a logbook itself
+
+1. Locate a SoundCloud page you want to embed, for example [https://soundcloud.com/crickets-tinnitussleepsolution](https://soundcloud.com/crickets-tinnitussleepsolution)
+2. Find the Logbook you want to embed into.
+3. Click on Embed icon on description.
+
+   ![](https://raw.githubusercontent.com/planetarypraxis/smartforests/main/docs/screenshots/embed_icon.png)
+
+4. Paste in SoundCloud URL.
+
+   ![](https://raw.githubusercontent.com/planetarypraxis/smartforests/main/docs/screenshots/embed_link.png)
+
+5. Click Insert button.
+6. When done you can either save the draft, or click the arrow next to Publish to Submit for Moderation.
+7. The SoundCloud widget should now be embedded onto the page.
+
+   ![](https://raw.githubusercontent.com/planetarypraxis/smartforests/main/docs/screenshots/soundcloud_embed.png)
+
+---
+
+## Creating a Tag
+
+To create a tag at the same time as adding it you can type it into the Tags box and click elsewhere on the screen.
+
+![](https://raw.githubusercontent.com/planetarypraxis/smartforests/main/docs/screenshots/AddTag.gif)
+
+### Translating a Tag
+
+It is good practice to submit the tag for translation after creating it, which you can do as follows:
+
+1. Using the left-hand sidebar, click "Snippets"
+2. Click "Tags" on the page that appears.
+3. Use the language switcher to select the language of the original tag.
+4. Click through the pages until you find the tag in the list.
+5. Click the overflow "..." to the right of the tag name.
+6. Select "Translate"
+7. Select all the languages, and then click "Submit".
+8. Find the tag again in the list of tags.
+9. Click the name of the tag to open the tag editor.
+10. In the top right of the page, ensure the info tab is open by clicking the "(i)" icon.
+11. Use the "Switch Locales" button here to work through the available languages.
+12. For each translation, click the "Translate automatically" button, with DeepL or with Google Translate for Hindi.
+
+---
+
+## Workflows
+
+Workflows in Wagtail allow you to moderate content on your site. You can set up a series of tasks that once complete will publish the page.
+
+A moderator approval workflow is already set up on the site.
+
+https://docs.wagtail.org/en/stable/editor_manual/administrator_tasks/managing_workflows.html
+
+---
+
+## Scheduled Publishing
+
+Page publishing can be scheduled through the Go live date/time feature in the Settings tab of the Edit page.
+
+https://docs.wagtail.org/en/stable/reference/pages/theory.html#scheduled-publishing
+
+---
+
+## Editing 'Information type' pages, e.g. "About"
+
+1. Using the left-hand sidebar, click "Pages", then the ">" arrow on the right of the "Atlas" entry in the language you are working on, 
+  then click on the page you wish to edit.
+2. Make changes to the content, then click "Publish".
+
+## Editing the footer
+
+1. Head to
+   https://atlas.smartforests.net/admin/wagtailmenus/flatmenu/
+2. Click "Footer"
+3. Add a link to an internal page e.g. About, Terms & Conditions or an external URL.
+4. Add the Link text you would like displayed.
+5. Hit save and you're done!
+
+---
+
+## Wagtail admin
+
+The Wagtail admin menu can be accessed from every public page by clicking on the Wagtail icon in the bottom right:
+
+<img width="116" alt="image" src="https://github.com/user-attachments/assets/1345eb0a-90a3-4bd5-a613-516733a57ec2">
+
