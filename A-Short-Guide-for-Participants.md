@@ -1,9 +1,6 @@
 ## Log into the site
 
-<a href="https://www.loom.com/share/58b4fc5335fa40d7b61244489f2a3be6">
-    <p>Signing into Smart Forests Atlas - Watch Video</p>
-    <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/58b4fc5335fa40d7b61244489f2a3be6-with-play.gif">
-  </a>
+<div style="position: relative; padding-bottom: 61.029411764705884%; height: 0;"><iframe src="https://www.loom.com/embed/e407eca24c2945778d76f3797b91a308?sid=024f5830-6fcd-428f-8342-f9fc1c1d36fa" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div>
 
 1. You will need your username and password.
 2. Head to [https://atlas.smartforests.net/admin](https://atlas.smartforests.net/admin)
