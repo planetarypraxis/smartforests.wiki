@@ -32,15 +32,15 @@ The steps for translating content are as follows:
 6. In the top right of the page, ensure the info tab is open by clicking the "(i)" icon.
 7. Use the "Switch Locales" button here to work through the available languages.
 8. For each translation, click the "Translate automatically" button, with DeepL or with Google Translate for Hindi.
-9. Publish the translation, or save it as a draft, to save it.
+9. Publish the translation to save it.
 
 ## Editing Translations
 
 1. Navigate to the Edit page of the content to translate.
 2. In the top right of the page, ensure the info tab is open by clicking the "(i)" icon.
 3. Use the "Switch Locales" button here to work through the available languages.
-4. For each translation, click the "Translate automatically" button, with DeepL or with Google Translate for Hindi.
-5. Publish the translation, or save it as a draft, to save it.
+4. Make edits to the translations.
+5. Publish the translation to save it.
 
 ## Translating Tags
 
