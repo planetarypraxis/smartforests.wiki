@@ -19,7 +19,7 @@ If you've forgotten your password, you can reset it at [https://atlas.smartfores
 
 ## Warning on editing content published in multiple languages
 
-Please note, content on the Atlas platform is provided in six languages, and editing the already published content will clear translations. E.G. If a page has been written in English, editing the page in English will cause translations to be lost.
+Please note, content on the Atlas platform is provided in six languages, and editing already published content will clear translations. E.G. If a page has been written in English, editing the page in English will cause translations to be lost.
 
 If you wish to make any updates to the published page you contributed to, please contact Smart Forests Atlas adminstrators.
 
