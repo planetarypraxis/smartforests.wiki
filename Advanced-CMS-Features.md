@@ -1,6 +1,6 @@
 ## Warning on editing translated content
 
-Please note, content on the Atlas platform is provided in six languages, and editing the already published content will clear translations. E.G. If a page has been written in English, editing the page in English will cause translations to be lost.
+Please note, content on the Atlas platform is provided in six languages, and editing already published content will clear translations. E.G. If a page has been written in English, editing the page in English will cause translations to be lost.
 
 These translations can be recovered by viewing the page revisions of the translated page.
 
