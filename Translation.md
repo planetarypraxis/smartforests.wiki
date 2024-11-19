@@ -42,6 +42,10 @@ The steps for translating content are as follows:
 4. Make edits to the translations.
 5. Publish the translation to save it.
 
+## Updating the Source Page after Translations
+
+Editing already published content will clear translations. Please be cautious when making updates to any published page. A good practice is to translate pages only when the source page is final, to prevent losing translations with any subsequent updates. For further technical details, refer to the internal documentation on Notion.
+
 ## Translating Tags
 
 See [Translating a Tag](https://github.com/planetarypraxis/smartforests/wiki/Advanced-CMS-Features#translating-a-tag)
