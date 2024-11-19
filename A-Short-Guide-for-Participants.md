@@ -102,12 +102,13 @@ Stories are longer articles focusing on a particular topic and linking together 
 
 1. Please make sure you have the right to use any images you include on the Atlas, and give appropriate credit.
 2. To add an image to a logbook entry or story click edit.
-3. Scroll to the body section and click the plus to add content.
+3. Scroll to the body section and click the plus icon to add content.
 4. Select or upload an image.
 5. Add alt text to describe the image for users with a visual impairment.
 6. Add a caption that specifies the source of the image.
-7. When you are finished, either save as a draft, or click Submit for Moderation to notify a member of the Smart Forests team that your page is ready for publishing.
-8. Once submitted you are done!
+7. You can add multiple images (and videos) along with texts as needed, and rearrange these elements using the up and down arrows. You may want to preview your post as you go - click the tablet icon in the top right corner.  
+8. When you are finished, either save as a draft, or click Submit for Moderation to notify a member of the Smart Forests team that your page is ready for publishing.
+9. Once submitted you are done!
 
 To add a cover image to a story, scroll down to the image section at the bottom of the page. Please add details/credits for the image at the end of the story text.
 
