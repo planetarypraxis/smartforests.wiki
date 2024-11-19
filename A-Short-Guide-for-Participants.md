@@ -57,7 +57,7 @@ The more diverse logbook entries the better! The site will be richer and more in
 5. Add some tags – these might be broadly the same as the main logbook page, but you can include additional tags.
 6. Add geographical data if the location for the logbook entry differs from the main logbook. For example, a project might be led from Mexico, but the specific element you want to draw attention to in a logbook entry might take place in Panama – in this case, the logbook could include both locations, and then both will show up on the map.
 7. Add text, quotations, images, or embedded videos to the body of the entry. The image that comes first will automatically become the image shown on the Logbooks index page (see below for more details about adding images).
-8. When finished you can either save the draft, or click the arrow next to Publish to Submit for Moderation.
+8. When finished, you can either save as a draft, or click Submit for Moderation to notify a member of the Smart Forests team that your page is ready for publishing.
 9. Once published you are done!
 
 <div>
@@ -84,7 +84,7 @@ Stories are longer articles focusing on a particular topic and linking together 
 5. Select what tags you want to be shown with the story.
 6. Add a geographical location as both a pin on the map and a place name.
 7. Add the body text of the story including any media content or images you would like.
-8. When you are finished either save the draft, or click the arrow next to Publish to Submit for Moderation.
+8. When you are finished, either save as a draft, or click Submit for Moderation to notify a member of the Smart Forests team that your page is ready for publishing.
 9. Once submitted you are done!
 
 <div>
@@ -106,7 +106,7 @@ Stories are longer articles focusing on a particular topic and linking together 
 4. Select or upload an image.
 5. Add alt text to describe the image for users with a visual impairment.
 6. Add a caption that specifies the source of the image.
-7. When you are finished, either save the draft, or click the arrow next to Publish to Submit for Moderation.
+7. When you are finished, either save as a draft, or click Submit for Moderation to notify a member of the Smart Forests team that your page is ready for publishing.
 8. Once submitted you are done!
 
 To add a cover image to a story, scroll down to the image section at the bottom of the page. Please add details/credits for the image at the end of the story text.
@@ -130,7 +130,7 @@ To add a cover image to a story, scroll down to the image section at the bottom 
 8. Add an image to appear at the top of the radio page. 
 9. Add a thumbnail image (this should ideally be square) to appear on the Radio index page.
 10. In the body section, add text to give a brief description of the radio content, including details of speakers, producers, etc.
-11. When you are finished, either save the draft, or click the arrow next to Publish to Submit for Moderation.
+11. When you are finished, either save as a draft, or click Submit for Moderation to notify a member of the Smart Forests team that your page is ready for publishing.
 12. Once submitted you are done!
 
 ---
@@ -144,7 +144,7 @@ To add a cover image to a story, scroll down to the image section at the bottom 
 4. Give the playlist a title.
 5. Select the Radio episodes you wish to be part of this playlist.
 6. In the body section, add text to give a brief description of the radio content, including details of speakers, producers, etc.
-7. When you are finished, either save the draft, or click the arrow next to Publish to Submit for Moderation.
+7. When you are finished,  either save as a draft, or click Submit for Moderation to notify a member of the Smart Forests team that your page is ready for publishing.
 8. Once submitted you are done!
 
 ---
@@ -160,7 +160,7 @@ To add a cover image to a story, scroll down to the image section at the bottom 
 6. Add a geographic location for the contributor if you wish.
 7. Add any text, media content or images you would like in the body field.
 8. Select a tag for the contributor to display them in the correct group on the Contributors page.
-9. When you are finished, either save the draft, or click the arrow next to Publish to Submit for Moderation.
+9. When you are finished,  either save as a draft, or click Submit for Moderation to notify a member of the Smart Forests team that your page is ready for publishing.
 10. Once submitted you are done!
 
 ---
