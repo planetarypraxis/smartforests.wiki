@@ -72,7 +72,9 @@ It is good practice to submit the tag for translation after creating it, which y
 
 ### More on Translation
 
+
 See [Translation](https://github.com/planetarypraxis/smartforests/wiki/Translation)
+
 ---
 
 ## Review and Approve a Post Submitted for Moderation
