@@ -69,7 +69,9 @@ It is good practice to submit the tag for translation after creating it, which y
   to the tag again, then click the name of the tag to get to this "Edit" page.
 9. In the top right of the page, ensure the info tab is open by clicking the "(i)" icon.
 10. Use the "Switch Locales" button here to work through the available languages.
-11. For each translation, click the "Translate automatically" button, with DeepL or with Google Translate for Hindi.
+11. For each translation, click the "Translate with X" button, with DeepL or with Google Translate for Hindi.
+![image](https://github.com/user-attachments/assets/9061404a-ec33-400e-a26b-ca33aa6cac86)
+
 12. Publish the translation to save it.
 
 ---
