@@ -72,7 +72,10 @@ It is good practice to submit the tag for translation after creating it, which y
 11. For each translation, click the "Translate with X" button, with DeepL or with Google Translate for Hindi.
 ![image](https://github.com/user-attachments/assets/9061404a-ec33-400e-a26b-ca33aa6cac86)
 
-12. Publish the translation to save it.
+12. **Ensure that the slug is valid** – it should include only the English letters a-z in lowercase, the numbers 0-9, underscores (_) and hyphens (-). This validation is automatically applied on the original Tags that are created, but unfortunately not on translated tags.
+13. Publish the translation to save it.
+
+### Translated Tag
 
 ---
 
