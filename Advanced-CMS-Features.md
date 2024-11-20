@@ -7,10 +7,14 @@ These translations can be recovered by viewing the page revisions of the transla
 ---
 ## Add SoundCloud embeds to Entries
 
-<a href="https://www.loom.com/share/280d3196b37c4656994e48c7b0e0c410">
-    <p>Adding SoundCloud to logbooks - Watch Video</p>
-    <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/280d3196b37c4656994e48c7b0e0c410-with-play.gif">
-  </a>
+<div>
+    <a href="https://www.loom.com/share/76620d8e3f7e4793bbc2b400c2ac773d">
+      <p>Adding Soundcloud or other embeds to Logbook Entries - Watch Video</p>
+    </a>
+    <a href="https://www.loom.com/share/76620d8e3f7e4793bbc2b400c2ac773d">
+      <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/76620d8e3f7e4793bbc2b400c2ac773d-6d2afdd3b7cdb83e-full-play.gif">
+    </a>
+  </div>
 
 1. Locate a SoundCloud page you want to embed, for example [https://soundcloud.com/crickets-tinnitussleepsolution](https://soundcloud.com/crickets-tinnitussleepsolution)
 2. Find a Logbook Entry you want to embed SoundCloud into.
