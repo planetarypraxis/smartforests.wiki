@@ -87,6 +87,25 @@ A moderator approval workflow is already set up on the site.
 
 https://docs.wagtail.org/en/stable/editor_manual/administrator_tasks/managing_workflows.html
 
+### Workflow Process
+
+When a contributor who isn't an admin or a moderator adds content to the site, they are not able to publish it right away.
+Instead, they must "Submit for moderation". When they do this, an email is sent to the moderators to notify
+them that there is content to be reviewed.
+
+The moderator has a choice – to approve the content and publish the page, to approve with a comment, or to reject
+with a comment. In all cases, the original author will receive an email to notify them. If necessary, they
+may then resubmit the content.
+
+<div>
+    <a href="https://www.loom.com/share/3ddc3e652e4d4615b6bff89bdeb30010">
+      <p>Moderation process - Watch Video</p>
+    </a>
+    <a href="https://www.loom.com/share/3ddc3e652e4d4615b6bff89bdeb30010">
+      <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/3ddc3e652e4d4615b6bff89bdeb30010-8d564f1b5dfc2aed-full-play.gif">
+    </a>
+  </div>
+
 ---
 
 ## Scheduled Publishing
