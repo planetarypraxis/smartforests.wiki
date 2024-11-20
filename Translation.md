@@ -42,9 +42,10 @@ The steps for translating content are as follows:
 4. Make edits to the translations.
 5. Publish the translation to save it.
 
-## Updating the Source Page after Translations
+## Warning: Updating the Source Page after Translations
 
-Editing already published content will clear translations. Please be cautious when making updates to any published page. A good practice is to translate pages only when the source page is final, to prevent losing translations with any subsequent updates. For further technical details, refer to the internal documentation on Notion.
+Editing already published content will clear translations. Please be cautious when making updates to any published page. A good practice is to translate pages only when the source page is final, to prevent losing translations with any subsequent updates. 
+The lost translations can be recovered by clicking "Translate with DeepL" or "Translate with Google" (if these buttons appear as active) or viewing the page revisions of each of the translated pages. For further technical details, refer to the internal documentation on Notion.
 
 ## Translating Tags
 
