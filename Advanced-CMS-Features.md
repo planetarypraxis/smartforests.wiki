@@ -27,23 +27,24 @@ These translations can be recovered by viewing the page revisions of the transla
 
 ## Add SoundCloud embeds to Logbooks
 
-To add a soundcloud to a logbook itself
+<div>
+    <a href="https://www.loom.com/share/09f7ca884bba4655ac3b17af5ff4083f">
+      <p>Adding Soundcloud embeds and images to Logbooks - Watch Video</p>
+    </a>
+    <a href="https://www.loom.com/share/09f7ca884bba4655ac3b17af5ff4083f">
+      <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/09f7ca884bba4655ac3b17af5ff4083f-cba94e264a868c0f-full-play.gif">
+    </a>
+  </div>
 
 1. Locate a SoundCloud page you want to embed, for example [https://soundcloud.com/crickets-tinnitussleepsolution](https://soundcloud.com/crickets-tinnitussleepsolution)
 2. Find the Logbook you want to embed into.
-3. Click on Embed icon on description.
-
-   ![](https://raw.githubusercontent.com/planetarypraxis/smartforests/main/docs/screenshots/embed_icon.png)
-
-4. Paste in SoundCloud URL.
-
-   ![](https://raw.githubusercontent.com/planetarypraxis/smartforests/main/docs/screenshots/embed_link.png)
-
-5. Click Insert button.
-6. When done you can either save the draft, or click the arrow next to Publish to Submit for Moderation.
-7. The SoundCloud widget should now be embedded onto the page.
-
-   ![](https://raw.githubusercontent.com/planetarypraxis/smartforests/main/docs/screenshots/soundcloud_embed.png)
+3. Click into the "Description" field.
+4. Either click the "+" button on the left, or type a new line followed by "/" to open the block menu.
+5. Select "Embed".
+6. Paste in SoundCloud URL.
+7. Click Insert button.
+8. When done you can either save the draft, or click the arrow next to Publish to Submit for Moderation.
+9. The SoundCloud widget should now be embedded onto the page.
 
 ---
 
