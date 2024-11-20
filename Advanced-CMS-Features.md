@@ -1,10 +1,3 @@
-## Warning on editing translated content
-
-Please note, content on the Atlas platform is provided in six languages, and editing already published content will clear translations. E.G. If a page has been written in English, editing the page in English will cause translations to be lost.
-
-These translations can be recovered by viewing the page revisions of the translated page.
-
----
 ## Add SoundCloud embeds to Entries
 
 <div>
@@ -76,6 +69,15 @@ It is good practice to submit the tag for translation after creating it, which y
 13. Publish the translation to save it.
 
 ### Translated Tag
+
+### More on Translation
+
+See [Translation](https://github.com/planetarypraxis/smartforests/wiki/Translation)
+---
+
+## Review and Approve a Post Submitted for Moderation
+
+Editors do not have permission to publish or unpublish content but can sumbit it for moderation by administrators. Once an editor submits their content, administrators will be notified via email - this is also displayed on the dashboard under the "Awaiting your review" section. A member of the admin team then review the submitted content and either publish it or request that the editor makes updates. 
 
 ---
 
